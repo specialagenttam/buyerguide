@@ -236,3 +236,23 @@ form.panel .consent input{width:auto;margin-top:4px}
 .loop a.step:hover h3{color:var(--pink)}
 
 .fine{margin-top:14px;font-size:11px;line-height:1.8;color:var(--gray)}.fine a{color:var(--gray);text-decoration:underline}
+/* Reading rule (Dec 2026): long text sits on off-white, black stays for headers, heroes and branding */
+.sec:has(> .article){background:#F7F4EE}
+.sec > .article > p,.sec > .article > ul li,.sec > .article > ol li,.sec > .article .faq details p{color:#2A2A2A}
+.sec > .article > h2,.sec > .article .faq h2{color:#0A0A0A}
+.sec > .article > p a,.sec > .article > ul a{color:#B0206E}
+.sec > .article > ul li b,.sec > .article > p b{color:#0A0A0A}
+.sec > .article .faq summary{color:#0A0A0A}
+.sec > .article .faq details{border-bottom-color:#D9D3C7}
+.sec > .article .note,.sec > .article .src{color:#5A5A5A}
+.sec > .article .feed > p{color:#2A2A2A}
+.sec > .article .feed h2{color:#0A0A0A}
+.sec > .article .feed .btn-ghost{border-color:#0A0A0A;color:#0A0A0A}
+.sec > .article .about-mini strong{color:#0A0A0A}.sec > .article .about-mini p{color:#2A2A2A}
+.sec > .article .about-mini{border-top-color:#D9D3C7!important}
+.sec > .article .dt td{color:#2A2A2A}.sec > .article .dt tr.hot td{color:#0A0A0A;background:#E6F78A}
+.article .btn-lime,.article .btn-pink{color:#0A0A0A!important}
+.article .btn-dark{color:#D1F51C!important}
+.sec.cream summary{color:#0A0A0A}
+.sec.cream details{border-color:#D9D3C7}
+.sec.cream details p{color:#2A2A2A}
