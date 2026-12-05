@@ -26,7 +26,7 @@ p+p{margin-top:14px}
 .btn-dark{background:var(--black);color:var(--lime)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 /* header */
-.site-head{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.96);border-bottom:1px solid var(--line)}
+.site-head{position:sticky;top:0;z-index:50;background:#0A0A0A;border-bottom:1px solid var(--line)}
 .head-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:14px}
 .brand{text-decoration:none;line-height:1}
 .brand b{font-family:var(--display);font-weight:400;font-size:26px;letter-spacing:.03em;display:block}
@@ -256,3 +256,5 @@ form.panel .consent input{width:auto;margin-top:4px}
 .sec.cream summary{color:#0A0A0A}
 .sec.cream details{border-color:#D9D3C7}
 .sec.cream details p{color:#2A2A2A}
+
+#sat-notice[hidden]{display:none!important}

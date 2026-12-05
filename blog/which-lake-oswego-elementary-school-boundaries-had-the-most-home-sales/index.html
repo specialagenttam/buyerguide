@@ -136,8 +136,8 @@ fbq('init','26144033741916258');fbq('track','PageView');})();</script>
 <button type="button" id="sat-out" style="background:transparent;color:#E8E8E8;border:1px solid #555;padding:9px 14px;cursor:pointer">Opt out</button>
 </div>
 <script>(function(){var n=document.getElementById('sat-notice');try{if(!localStorage.getItem('sat_notice'))n.hidden=false;}catch(e){n.hidden=false;}
-document.getElementById('sat-ok').onclick=function(){try{localStorage.setItem('sat_notice','1')}catch(e){}n.hidden=true};
-document.getElementById('sat-out').onclick=function(){try{localStorage.setItem('sat_notice','1');localStorage.setItem('sat_optout','1')}catch(e){}n.hidden=true;location.reload()};})();</script>
+document.getElementById('sat-ok').onclick=function(){try{localStorage.setItem('sat_notice','1')}catch(e){}n.hidden=true;n.style.display='none'};
+document.getElementById('sat-out').onclick=function(){try{localStorage.setItem('sat_notice','1');localStorage.setItem('sat_optout','1')}catch(e){}n.hidden=true;n.style.display='none';location.reload()};})();</script>
 <!-- /SAT notice -->
 </body>
 </html>
