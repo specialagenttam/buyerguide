@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Holiday Gift Kit | Special Agent Tam</title>
+<meta name="description" content="Print your gift card, a filled-in practice gift letter and the deposit checklist to tuck in with your check.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.kit{max-width:760px}
+.kit h2{font-size:clamp(28px,3.4vw,38px);color:var(--lime);margin:40px 0 10px}
+.kit p{color:#DADADA}
+.kf{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin-top:18px}
+.kf .full{grid-column:1/-1}
+.kf label{display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#CFCFCF}
+.kf input,.kf select{width:100%;margin-top:6px;background:#0A0A0A;color:#fff;border:1px solid #444;padding:11px 12px;font-size:17px;font-family:var(--body)}
+@media (max-width:700px){.kf{grid-template-columns:1fr}}
+.warn{background:var(--lime);color:#0A0A0A;padding:14px 16px;font-weight:700;margin-top:22px}
+/* printable sheets */
+.sheet{background:#fff;color:#0A0A0A;margin:28px 0;padding:40px 44px;box-shadow:0 0 0 1px #333}
+.sheet p,.sheet li{color:#0A0A0A}
+.card{background:var(--pink);color:#0A0A0A;padding:0;overflow:hidden}
+.card .front{padding:48px 40px 40px;text-align:center}
+.card .front .kicker{font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:13px}
+.card .front h3{font-size:clamp(40px,7vw,64px);line-height:.95;margin-top:14px;color:#0A0A0A}
+.card .porch{width:100%;max-width:340px;margin:20px auto 0;display:block}
+.card .front h3{margin-top:20px}
+.card .back{background:#0A0A0A;color:#fff;text-align:center;padding:36px 30px 32px}
+.card .back .sigscript{font-family:"Great Vibes","Brush Script MT",cursive;font-size:44px;color:var(--lime);line-height:1}
+.card .back .bbrand{font-family:var(--display);font-size:34px;letter-spacing:.03em;margin-top:14px}
+.card .back .bbrand span{color:var(--pink)}
+.card .back .bsub{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#A0A0A0;margin-top:6px}
+.card .back .bphone{font-family:var(--display);font-size:30px;color:var(--pink);margin-top:16px}
+.card .back .bweb{font-size:13px;color:#D6D6D6;margin-top:8px}
+@media print{.card .back{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.card .inside{background:var(--lime);padding:32px 40px}
+.card .inside .amt{font-family:var(--display);font-size:clamp(48px,8vw,76px);line-height:1;color:var(--pink);-webkit-text-stroke:1px #0A0A0A}
+.card .inside p{font-size:19px;margin-top:10px}
+.card .dep{background:#0A0A0A;color:var(--lime);padding:14px 18px;margin-top:18px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:15px}
+.card .sig{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:18px;font-weight:700}
+.letter h3{color:#0A0A0A;font-size:30px}
+.letter .stamp{display:inline-block;border:3px solid var(--pink);color:var(--pink);font-weight:800;letter-spacing:.14em;padding:6px 10px;text-transform:uppercase;font-size:13px}
+.letter .line{border-bottom:1px solid #0A0A0A;display:inline-block;min-width:240px;height:28px;margin-top:24px}
+.letter dl{display:grid;grid-template-columns:200px 1fr;gap:6px 14px;margin-top:18px;font-size:16px}
+.letter dt{font-weight:700}
+.check h3{color:#0A0A0A;font-size:30px}
+.check ol{margin:16px 0 0 22px}.check li{margin-top:10px;font-size:17px}
+.check .box{display:inline-block;width:16px;height:16px;border:2px solid #0A0A0A;margin-right:10px;vertical-align:-2px}
+.tiny{font-size:12px;color:#4A4A4A!important;margin-top:18px}
+
+.taggrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.gtag{border:2px dashed #0A0A0A;background:#DB308C;padding:18px;text-align:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.gtag .tk{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.gtag .th{font-family:var(--display);font-size:24px;line-height:1;margin-top:8px;text-transform:uppercase}
+.gtag .tt{background:#D1F51C;margin-top:12px;padding:8px;font-size:14px;text-align:left}
+.gtag .tb{font-family:var(--display);font-size:14px;margin-top:10px;color:#0A0A0A}.gtag .tb span{color:#fff}
+@media screen and (max-width:700px){.sheet{padding:26px 20px}.taggrid{grid-template-columns:1fr}.letter dl,.check dl{grid-template-columns:1fr!important}}
+.noxmas{display:none}
+body.no-xmas .xmas{display:none}body.no-xmas .noxmas{display:inline}
+/* folded print layouts, hidden on screen */
+.pf{display:none}
+.pf .front{background:#DB308C!important;text-align:center;padding:18px 14px;height:100%}
+.pf .inside{background:#D1F51C!important;padding:22px 20px;height:100%}
+.pf .back{background:#0A0A0A;color:#fff;text-align:center;height:100%;display:flex;flex-direction:column;justify-content:center;padding:18px}
+.pf .front .kicker{font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:11px}
+.pf .front h3{color:#0A0A0A;margin-top:10px;font-size:26px;line-height:.95}
+.pf .porch{width:100%;max-width:260px;margin:10px auto 0;display:block}
+.pf .inside .dep{background:#0A0A0A;color:var(--lime);padding:10px 12px;margin-top:14px;font-weight:800;text-transform:uppercase;font-size:12px}
+.pf .inside .amt{font-family:var(--display);font-size:46px;line-height:1;color:var(--pink);-webkit-text-stroke:1px #0A0A0A}
+.pf .inside p{color:#0A0A0A;font-size:15px;margin-top:8px}
+.pf [data-slot="inside"] .dep{display:none}
+.pf .in2 .kicker{font-family:var(--display);font-size:30px;color:#0A0A0A;text-transform:uppercase}
+.pf .back .sigscript{font-family:"Great Vibes",cursive;font-size:34px;color:var(--lime)}
+.pf .back .bbrand{font-family:var(--display);font-size:24px;margin-top:8px}.pf .back .bbrand span{color:var(--pink)}
+.pf .back .bsub{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#A0A0A0;margin-top:4px}
+.pf .back .bphone{font-family:var(--display);font-size:22px;color:var(--pink);margin-top:10px}
+.pf .back .bweb{font-size:11px;color:#D6D6D6;margin-top:6px}
+@media print{
+  body.print-qf .card,body.print-hf .card{display:none!important}
+  body.print-qf .qf{display:grid;grid-template-columns:4.25in 4.25in;grid-template-rows:5.47in 5.47in;width:8.5in;height:10.94in;overflow:hidden;page-break-after:always;break-after:page}
+  body.print-hf .hf{display:grid;grid-template-columns:5.5in 5.5in;width:11in;height:8.44in;overflow:hidden;page-break-after:always;break-after:page}
+  .pf .q,.pf .h{overflow:hidden}
+  .pf .rot>div{transform:rotate(180deg)}
+  .pf *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet.letter,.sheet.check,.sheet.tags{page-break-before:always}
+  .sheet.tags{page-break-after:auto;break-after:auto}
+  .page-hero,main,section{padding:0!important;margin:0!important;min-height:0!important}
+}
+@page cardqf{size:letter portrait;margin:0}
+@page cardhf{size:letter landscape;margin:0}
+.qf{page:cardqf}.hf{page:cardhf}
+@media print{
+  @page{margin:.5in}
+  body{background:#fff}
+  .util,.site-head,.site-foot,.noprint,.tagstrip{display:none!important}
+  .sheet{box-shadow:none;margin:0;page-break-after:always;break-after:page}
+  .card,.card .inside,.card .dep{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+<!-- SAT tracking: Meta Pixel (opt-out aware) -->
+<script>(function(){try{if(localStorage.getItem('sat_optout')==='1')return;}catch(e){}
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','26144033741916258');fbq('track','PageView');})();</script>
+</head>
+<body>
+<div class="util"><div class="wrap util-in"><span>Special Agent Tam · eXp Realty</span><span>Call or text: <a href="tel:+15033495236">(503) 349-5236</a></span></div></div>
+<header class="site-head"><div class="wrap head-in"><a class="brand" href="/"><b>SPECIAL AGENT <span>TAM</span></b><small>Tamara Stone · eXp Realty</small></a><nav class="nav" aria-label="Main"><a href="/buy/">Buy</a><a href="/sell/">Sell</a><a href="/lake-oswego/">Lake Oswego</a><a href="/blog/">Blog</a><a class="btn btn-pink" href="https://book.specialagenttam.com">Book a Call</a></nav></div></header>
+<main>
+<div class="tagstrip"><div class="wrap">Lake Oswego local. Your Move, My Mission.</div></div>
+<section class="page-hero"><div class="wrap kit">
+  <div class="noprint"><div class="label" id="k-label">Your Holiday Gift Kit</div>
+  <h1 style="margin-top:14px;font-size:clamp(42px,7vw,84px)" id="k-h1">Wrap up a <span style="color:var(--pink)">front door.</span></h1>
+  <p class="lede">Fill in the details once. Your card, a filled-in practice gift letter, checklists for the giver and the buyer, a how-to-send-it page, family talking points and gift tags all print together, ready to tuck in the envelope with the check.</p></div>
+
+  <div class="noprint">
+  <h2>1. Fill in the gift</h2>
+  <div class="kf">
+    <div><label for="k-giver">Who is giving</label><input id="k-giver" placeholder="Mom and Dad"></div>
+    <div><label for="k-buyer">Who is buying</label><input id="k-buyer" placeholder="Jordan"></div>
+    <div><label for="k-rel">Relationship to the buyer</label><select id="k-rel"><option>Parents</option><option>Parent</option><option>Grandparents</option><option>Grandparent</option><option>Aunt or uncle</option><option>Sibling</option><option>Spouse or domestic partner</option><option>Fianc&eacute;</option><option>Other relative</option></select></div>
+    <div><label for="k-amt">Gift amount ($)</label><input id="k-amt" inputmode="numeric" placeholder="19000"></div>
+    <div><label for="k-date">Date of gift</label><input id="k-date" type="date"></div>
+    <div><label for="k-phone">Giver phone</label><input id="k-phone" type="tel" placeholder="(503) 555-0100"></div>
+    <div class="full"><label for="k-addr">Giver mailing address</label><input id="k-addr" placeholder="123 Main St, Lake Oswego, OR 97034"></div>
+    <div class="full"><label for="k-prop">Home being bought (leave blank if they haven't found it yet)</label><input id="k-prop" placeholder="To be determined"></div>
+    <div><label for="k-occ">Occasion</label><select id="k-occ"><option value="christmas">Christmas</option><option value="holidays">Happy Holidays</option><option value="birthday">Birthday</option><option value="graduation">Graduation</option><option value="wedding">Wedding</option><option value="anniversary">Anniversary</option><option value="baby">New baby</option><option value="congrats">Congratulations</option><option value="just">Just because</option></select></div>
+    <div><label for="k-greet">Your own greeting (optional)</label><input id="k-greet" maxlength="40" placeholder="Happy 30th, Jordan!"></div>
+    <div class="full"><label for="k-door">Card says</label><select id="k-door"><option value="first">This is for your first front door</option><option value="next">This is for your next front door</option></select></div>
+    <div class="full"><label for="k-note">Your note in the card (optional)</label><input id="k-note" maxlength="140" placeholder="We are so proud of you."></div>
+  </div>
+  <div class="warn">Practice copy. Most lenders have the giver and the buyer sign the lender's own gift letter. This one gathers every detail they ask for, so the real one takes two minutes.</div>
+  <div class="btns"><button class="btn btn-pink" type="button" onclick="kitPrint('qf')">Print at home &rarr;</button><button class="btn btn-lime" type="button" onclick="kitPrint('hf')">Print at a shop &rarr;</button><a class="btn btn-ghost" href="https://book.specialagenttam.com">Book a call with Tam</a></div>
+  <p style="margin-top:16px"><b>Print at home:</b> any printer, one side of plain 8.5 x 11 paper. Fold it in half top to bottom, then in half again. Fold the check once to tuck it inside.</p><p><b>Print at a shop:</b> Staples, FedEx Office or a two-sided home printer. Use card stock, two-sided, flip on short edge. Fold once for a 5.5 x 8.5 card the check lies flat in.</p>
+  <p class="tiny" style="color:#A0A0A0!important">What you type stays in your browser. Nothing is sent or saved.</p>
+  <h2>2. Preview</h2>
+  </div>
+
+  <!-- CARD -->
+  <div class="sheet card">
+    <div class="front">
+      <div class="kicker c-kicker">Merry Christmas</div>
+      <svg class="porch" viewBox="0 0 320 300" role="img" aria-label="A front porch with a door, a holiday wreath and lights">
+        <rect x="0" y="0" width="320" height="300" fill="#DB308C"/>
+        <!-- roof and lights -->
+        <path d="M20 96 L160 20 L300 96 Z" fill="#0A0A0A"/>
+        <g class="xmas">
+        <path d="M34 98 Q60 112 86 98 Q112 112 138 98 Q164 112 190 98 Q216 112 242 98 Q268 112 290 98" fill="none" stroke="#0A0A0A" stroke-width="2"/>
+        <g fill="#D1F51C"><circle cx="47" cy="106" r="5"/><circle cx="99" cy="106" r="5"/><circle cx="151" cy="106" r="5"/><circle cx="203" cy="106" r="5"/><circle cx="255" cy="106" r="5"/></g>
+        <g fill="#FFFFFF"><circle cx="73" cy="106" r="5"/><circle cx="125" cy="106" r="5"/><circle cx="177" cy="106" r="5"/><circle cx="229" cy="106" r="5"/><circle cx="279" cy="106" r="5"/></g>
+        </g>
+        <!-- house wall -->
+        <rect x="40" y="114" width="240" height="150" fill="#F1EBDF"/>
+        <!-- porch posts -->
+        <rect x="48" y="114" width="12" height="150" fill="#0A0A0A"/><rect x="260" y="114" width="12" height="150" fill="#0A0A0A"/>
+        <!-- windows -->
+        <rect x="76" y="150" width="44" height="52" fill="#D1F51C" stroke="#0A0A0A" stroke-width="5"/><path d="M98 150v52M76 176h44" stroke="#0A0A0A" stroke-width="4"/>
+        <rect x="200" y="150" width="44" height="52" fill="#D1F51C" stroke="#0A0A0A" stroke-width="5"/><path d="M222 150v52M200 176h44" stroke="#0A0A0A" stroke-width="4"/>
+        <!-- door -->
+        <rect x="132" y="132" width="56" height="132" fill="#0A0A0A"/>
+        <rect x="140" y="140" width="40" height="116" fill="#DB308C"/>
+        <circle cx="174" cy="204" r="4" fill="#D1F51C"/>
+        <g class="xmas"><!-- wreath -->
+        <circle cx="160" cy="178" r="17" fill="none" stroke="#2F7D32" stroke-width="10"/>
+        <g fill="#D1F51C"><circle cx="160" cy="161" r="3"/><circle cx="176" cy="176" r="3"/><circle cx="148" cy="190" r="3"/><circle cx="170" cy="191" r="3"/><circle cx="145" cy="170" r="3"/></g>
+        <path d="M152 194 L160 202 L168 194 L160 212 Z" fill="#FFFFFF"/></g>
+        <g class="noxmas"><rect x="141" y="166" width="38" height="20" fill="#F1EBDF" stroke="#0A0A0A" stroke-width="2"/><text x="160" y="181" font-size="10" text-anchor="middle" font-family="Arial" font-weight="700" fill="#0A0A0A">HOME</text></g>
+        <!-- steps and welcome mat -->
+        <rect x="112" y="264" width="96" height="12" fill="#0A0A0A"/><rect x="100" y="276" width="120" height="12" fill="#0A0A0A"/>
+        <rect x="140" y="258" width="40" height="6" fill="#D1F51C"/>
+        <!-- planters -->
+        <rect x="104" y="236" width="20" height="28" fill="#0A0A0A"/><circle cx="114" cy="230" r="12" fill="#2F7D32"/>
+        <rect x="196" y="236" width="20" height="28" fill="#0A0A0A"/><circle cx="206" cy="230" r="12" fill="#2F7D32"/>
+      </svg>
+      <h3 class="c-head">This is for your first front door.</h3>
+    </div>
+    <div class="inside">
+      <p><b>To:</b> <span data-k="buyer">Jordan</span></p>
+      <div class="amt" data-k="amt">$19,000</div>
+      <p>toward your home. <span data-k="note">We are so proud of you.</span></p>
+      <p><b>Love,</b> <span data-k="giver">Mom and Dad</span></p>
+      <div class="dep c-dep">Deposit this check by December 31 so it counts for this year.</div>
+    </div>
+    <div class="back">
+      <div class="sigscript">Tamara Stone</div>
+      <div class="bbrand">SPECIAL AGENT <span>TAM</span></div>
+      <div class="bsub">Real Estate · eXp Realty</div>
+      <div class="bphone">(503) 349-5236</div>
+      <div class="bweb">specialagenttam.com · Your Move, My Mission</div>
+    </div>
+  </div>
+
+
+  <!-- HOME PRINT: quarter fold, one side of letter paper -->
+  <div class="pf qf">
+    <div class="q q1 rot"><div class="inside" data-slot="inside"></div></div>
+    <div class="q q2 rot"><div class="inside in2"><div class="kicker c-kicker">Merry Christmas</div><p style="font-size:15px;margin-top:10px">A little something for a big step.</p><div class="dep c-dep"></div></div></div>
+    <div class="q q3"><div class="back" data-slot="back"></div></div>
+    <div class="q q4"><div class="front" data-slot="front"></div></div>
+  </div>
+  <!-- SHOP PRINT: half fold, two sides, landscape -->
+  <div class="pf hf hf1"><div class="h"><div class="back" data-slot="back"></div></div><div class="h"><div class="front" data-slot="front"></div></div></div>
+  <div class="pf hf hf2"><div class="h"><div class="inside in2"><div class="kicker c-kicker">Merry Christmas</div><p style="font-size:18px;margin-top:12px">A little something for a big step.</p><div class="dep c-dep"></div></div></div><div class="h"><div class="inside" data-slot="inside"></div></div></div>
+  <!-- LETTER -->
+  <div class="sheet letter">
+    <span class="stamp">Practice copy: your lender's form comes first</span>
+    <h3 style="margin-top:16px">Gift letter</h3>
+    <p style="margin-top:14px">I/We, <b data-k="giver">Mom and Dad</b>, the <b data-k="rel">parents</b> of <b data-k="buyer">Jordan</b>, have given or will give a gift of <b data-k="amt">$19,000</b> on <b data-k="date">________</b> to <b data-k="buyer">Jordan</b> toward the purchase of a home that will be their primary residence<span data-k="propline">, located at to be determined</span>.</p>
+    <p>This is a gift. No repayment is expected or implied, in cash or in future services. The money comes from the giver's own funds and is not borrowed.</p>
+    <dl>
+      <dt>Giver</dt><dd data-k="giver">Mom and Dad</dd>
+      <dt>Giver address</dt><dd data-k="addr">________</dd>
+      <dt>Giver phone</dt><dd data-k="phone">________</dd>
+      <dt>Relationship</dt><dd data-k="relcap">Parents</dd>
+      <dt>Buyer</dt><dd data-k="buyer">Jordan</dd>
+      <dt>Amount</dt><dd data-k="amt">$19,000</dd>
+      <dt>How it was sent</dt><dd>Check or bank transfer from the giver's account</dd>
+    </dl>
+    <p>Giver signature <span class="line"></span> Date <span class="line" style="min-width:120px"></span></p>
+    <p>Buyer signature <span class="line"></span> Date <span class="line" style="min-width:120px"></span></p>
+    <p class="tiny">Lenders usually also ask for the giver's bank statement showing the money leaving, the buyer's deposit receipt and a copy of the check. Not tax or legal advice.</p>
+  </div>
+
+  <!-- CHECKLIST -->
+  <div class="sheet check">
+    <h3>Gift checklist</h3>
+    <ol style="list-style:none;margin-left:0">
+      <li><span class="box"></span><b id="l-dep">Deposit the check by December 31.</b> <span id="l-dep2">A check that sits until January counts toward next year.</span></li>
+      <li><span class="box"></span>Use a check or bank transfer from the giver's own account. No cash.</li>
+      <li><span class="box"></span>Giver: keep the bank statement that shows the money leaving.</li>
+      <li><span class="box"></span>Buyer: keep the deposit receipt and a photo of the check.</li>
+      <li><span class="box"></span>Sign the lender's gift letter. Use this practice copy to fill it in fast.</li>
+      <li><span class="box"></span>Over <span id="l-lim">$19,000</span> from one giver to one person this year? The giver files IRS Form 709. Tax is only due past the lifetime exemption.</li>
+      <li><span class="box"></span>Tell your agent about the gift early, before an offer.</li>
+    </ol>
+    <p style="margin-top:22px"><b>Need a realtor to help your family member buy, or help buying or selling yourself? I'm your home girl.</b> Your move, my mission.</p>
+    <p class="tiny">Tamara Stone, Broker · eXp Realty · Oregon License #201235217 · (503) 349-5236 · Equal Housing Opportunity. I'm a real estate broker, not a tax advisor or attorney.</p>
+  </div>
+
+  <!-- BUYER'S HALF -->
+  <div class="sheet check">
+    <span class="stamp" style="display:inline-block;border:3px solid #DB308C;color:#DB308C;font-weight:800;letter-spacing:.14em;padding:6px 10px;text-transform:uppercase;font-size:13px">For the buyer</span>
+    <h3 style="margin-top:14px">You got a gift. Now what?</h3>
+    <ol style="list-style:none;margin-left:0">
+      <li><span class="box"></span><b>Deposit it right away.</b> <span class="c-buydep">Before December 31 if you want it to count for this year.</span></li>
+      <li><span class="box"></span>Don't move it around. Leave it in the account you deposited it in until closing.</li>
+      <li><span class="box"></span>Save the deposit receipt and a photo of the check, or the transfer confirmation.</li>
+      <li><span class="box"></span>Tell your lender about the gift at the start. They'll send you their gift letter.</li>
+      <li><span class="box"></span>Gift money covers the down payment, closing costs and earnest money on a home you'll live in.</li>
+      <li><span class="box"></span>Get pre-approved before you tour, so you know your real number.</li>
+      <li><span class="box"></span>Book a call with Tam. We'll map your timeline and the areas that fit you.</li>
+    </ol>
+    <p style="margin-top:22px"><b>Ready to start looking? I'm your home girl.</b> Your move, my mission.<br>Book a call: book.specialagenttam.com · (503) 349-5236</p>
+  </div>
+
+  <!-- HOW TO SEND IT -->
+  <div class="sheet check">
+    <h3>How to send the money</h3>
+    <dl style="display:grid;grid-template-columns:150px 1fr;gap:10px 14px;margin-top:18px;font-size:16px">
+      <dt><b>Check</b></dt><dd>Easy to put in a card. The buyer deposits it and keeps the receipt.</dd>
+      <dt><b>Bank transfer</b></dt><dd>Clean paper trail. Both bank statements show the money moving.</dd>
+      <dt><b>Zelle</b></dt><dd>Works, and lenders treat it like a transfer. Many banks cap Zelle per day, so a large gift can take several days. Check your bank's limit first.</dd>
+      <dt><b>Wire to escrow</b></dt><dd>Best for gifts sent at closing. The money goes straight to the title company.</dd>
+      <dt><b>Cash</b></dt><dd>Skip it. Lenders can't trace it, and it can hold up the loan.</dd>
+    </dl>
+    <div style="background:#0A0A0A;color:#D1F51C;padding:16px 18px;margin-top:22px;-webkit-print-color-adjust:exact;print-color-adjust:exact">
+      <b style="text-transform:uppercase;letter-spacing:.06em">Wire fraud warning</b>
+      <p style="color:#fff;margin-top:8px">Scammers send fake wire instructions that look real. Before you wire a dollar, call the title company at a number you look up yourself. Never use a phone number from the email. Title companies rarely change wire instructions by email. If one does, stop and call.</p>
+    </div>
+  </div>
+
+  <!-- FAMILY CONVERSATION -->
+  <div class="sheet check">
+    <h3>Talk it through first</h3>
+    <p style="margin-top:12px">Three questions that keep a generous gift from turning into a hard holiday.</p>
+    <ol style="margin:16px 0 0 22px">
+      <li><b>Is this a gift or a loan?</b> A gift means no payback, ever. If you'd want it back, lenders treat it as a loan, and it counts against the buyer's debt.</li>
+      <li><b>Are we treating everyone fairly?</b> If you help one kid now, decide how you'll handle the others, so nobody is surprised later.</li>
+      <li><b>Does the timing work for both of us?</b> The giver may want to split it across December and January. The buyer needs it in their account before the lender reviews statements.</li>
+    </ol>
+    <p class="tiny">Big gift or estate questions? Talk with a tax pro or estate attorney. I'm a real estate broker, not a tax advisor or attorney.</p>
+  </div>
+
+  <!-- GIFT TAGS -->
+  <div class="sheet tags">
+    <h3 style="color:#0A0A0A;font-size:30px">Gift tags</h3>
+    <p style="margin-top:8px">Cut along the edges. Tie one to the house key keychain.</p>
+    <div class="taggrid">
+      <div class="gtag"><div class="tk c-kicker">Merry Christmas</div><div class="th c-head">This is for your first front door.</div><div class="tt">To: <span data-k="buyer">Jordan</span><br>From: <span data-k="giver">Mom and Dad</span></div><div class="tb">SPECIAL AGENT <span>TAM</span></div></div>
+      <div class="gtag"><div class="tk c-kicker">Merry Christmas</div><div class="th c-head">This is for your first front door.</div><div class="tt">To: <span data-k="buyer">Jordan</span><br>From: <span data-k="giver">Mom and Dad</span></div><div class="tb">SPECIAL AGENT <span>TAM</span></div></div>
+      <div class="gtag"><div class="tk c-kicker">Merry Christmas</div><div class="th c-head">This is for your first front door.</div><div class="tt">To: <span data-k="buyer">Jordan</span><br>From: <span data-k="giver">Mom and Dad</span></div><div class="tb">SPECIAL AGENT <span>TAM</span></div></div>
+      <div class="gtag"><div class="tk c-kicker">Merry Christmas</div><div class="th c-head">This is for your first front door.</div><div class="tt">To: <span data-k="buyer">Jordan</span><br>From: <span data-k="giver">Mom and Dad</span></div><div class="tb">SPECIAL AGENT <span>TAM</span></div></div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer class="site-foot noprint"><div class="wrap"><div class="legal"><span>Tamara Stone, Broker · Oregon License #201235217 · eXp Realty, LLC</span><span>Equal Housing Opportunity</span></div></div></footer>
+<script>
+(function(){
+  var LIMITS={2025:19000,2026:19000,2027:20000};
+  var now=new Date(),y=now.getFullYear(),dec=now.getMonth()===11;
+  var lim=LIMITS[y]||LIMITS[Math.max.apply(null,Object.keys(LIMITS).map(Number))];
+  function $(id){return document.getElementById(id)}
+  function setAll(sel,t){document.querySelectorAll(sel).forEach(function(e){e.textContent=t})}
+  /* build the folded print versions from the preview card */
+  var C=document.querySelector('.card');
+  document.querySelectorAll('[data-slot]').forEach(function(slot){var src=C.querySelector('.'+slot.getAttribute('data-slot'));if(src)slot.innerHTML=src.innerHTML;});
+  function money(v){var n=parseInt(String(v).replace(/[^0-9]/g,''),10);return isNaN(n)?'$________':'$'+n.toLocaleString('en-US')}
+  if(!dec){
+    $('k-label').textContent='Your Home Gift Kit';
+    $('k-h1').innerHTML='Wrap up a <span style="color:var(--pink)">front door.</span>';
+    setAll('.c-kicker','Congratulations');setAll('.c-buydep','Gifts count in the year the check is deposited and clears.');
+    
+    setAll('.c-dep','Deposit this check right away and keep the receipt for your lender.');
+    $('l-dep').textContent='Deposit the check right away.';
+    $('l-dep2').textContent='Gifts count in the year the check is deposited and clears.';
+  }
+  $('l-lim').textContent='$'+lim.toLocaleString('en-US');
+  $('k-amt').placeholder=String(lim);
+  function fill(){
+    var v={giver:$('k-giver').value||'Mom and Dad',buyer:$('k-buyer').value||'Jordan',amt:money($('k-amt').value||lim),
+      rel:$('k-rel').value.toLowerCase(),relcap:$('k-rel').value,addr:$('k-addr').value||'________',phone:$('k-phone').value||'________',
+      note:$('k-note').value||'We are so proud of you.',date:'________'};
+    var d=$('k-date').value;if(d){var p=d.split('-');v.date=new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}
+    setAll('.c-head','This is for your '+($('k-door').value==='next'?'next':'first')+' front door.');
+    var pr=$('k-prop').value;v.propline=pr?', located at '+pr:'';
+    document.querySelectorAll('[data-k]').forEach(function(el){var k=el.getAttribute('data-k');if(k in v)el.textContent=v[k]});
+  }
+  document.querySelectorAll('.kf input,.kf select').forEach(function(el){el.addEventListener('input',function(){fill();if(window.__occ)window.__occ()});el.addEventListener('change',function(){fill();if(window.__occ)window.__occ()})});
+
+
+  var OCC={christmas:'Merry Christmas',holidays:'Happy Holidays',birthday:'Happy Birthday',graduation:'Congrats, Grad',wedding:'Happy Wedding Day',anniversary:'Happy Anniversary',baby:'Welcome, Little One',congrats:'Congratulations',just:'Just Because'};
+  $('k-occ').value=dec?'christmas':'just';
+  function occFill(){
+    var o=$('k-occ').value,x=(o==='christmas'||o==='holidays');
+    document.body.classList.toggle('no-xmas',!x);
+    setAll('.c-kicker',$('k-greet').value||OCC[o]);
+    var decTxt=dec&&x;
+    setAll('.c-dep',decTxt?'Deposit this check by December 31 so it counts for this year.':'Deposit this check right away and keep the receipt for your lender.');
+  }
+  ['k-occ','k-greet'].forEach(function(id){$(id).addEventListener('input',occFill);$(id).addEventListener('change',occFill)});
+  occFill();window.__occ=occFill;
+  window.kitPrint=function(m){document.body.classList.remove('print-qf','print-hf');document.body.classList.add('print-'+m);window.print();};
+  fill();
+})();
+</script>
+<!-- SAT notice -->
+<div id="sat-notice" class="noprint" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:99;max-width:720px;margin:0 auto;background:#141414;border:1px solid #262626;border-left:4px solid #D1F51C;padding:14px 16px;font-size:14px;color:#E8E8E8;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+<span style="flex:1;min-width:220px">This site uses cookies and the Meta Pixel to measure visits and show you relevant ads. <a href="/privacy.html" style="color:#DB308C">Privacy</a></span>
+<button type="button" id="sat-ok" style="background:#D1F51C;color:#0A0A0A;border:0;padding:9px 14px;font-weight:800;cursor:pointer">OK</button>
+<button type="button" id="sat-out" style="background:transparent;color:#E8E8E8;border:1px solid #555;padding:9px 14px;cursor:pointer">Opt out</button>
+</div>
+<script>(function(){var n=document.getElementById('sat-notice');try{if(!localStorage.getItem('sat_notice'))n.hidden=false;}catch(e){n.hidden=false;}
+document.getElementById('sat-ok').onclick=function(){try{localStorage.setItem('sat_notice','1')}catch(e){}n.hidden=true;n.style.display='none'};
+document.getElementById('sat-out').onclick=function(){try{localStorage.setItem('sat_notice','1');localStorage.setItem('sat_optout','1')}catch(e){}n.hidden=true;n.style.display='none';location.reload()};})();</script>
+<!-- /SAT notice -->
+</body>
+</html>
