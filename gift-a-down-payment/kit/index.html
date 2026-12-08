@@ -83,6 +83,8 @@ body.no-xmas .xmas{display:none}body.no-xmas .noxmas{display:inline}
   body.print-qf .qf{display:grid;grid-template-columns:4.25in 4.25in;grid-template-rows:5.47in 5.47in;width:8.5in;height:10.94in;overflow:hidden;page-break-after:always;break-after:page}
   body.print-hf .hf{display:grid;grid-template-columns:5.5in 5.5in;width:11in;height:8.44in;overflow:hidden;page-break-after:always;break-after:page}
   .pf .q,.pf .h{overflow:hidden}
+.qf .q>div{padding:.45in .45in!important;box-sizing:border-box}
+@media print{body.print-qf .wrap,body.print-hf .wrap,body.print-qf main,body.print-hf main{padding:0!important;margin:0!important;max-width:none!important}}
   .pf .rot>div{transform:rotate(180deg)}
   .pf *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .sheet.letter,.sheet.check,.sheet.tags{page-break-before:always}
