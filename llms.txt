@@ -11,6 +11,7 @@
 - [Search homes](https://specialagenttam.com/search/): Homes for sale.
 - [Home value](https://specialagenttam.com/home-value/): What is my home worth?
 - [Homes Tam has marketed](https://specialagenttam.com/listings/): Recent listings, including one sold $51,000 over asking in 5 days.
+- [7470 Cason Cir, Gladstone](https://specialagenttam.com/listings/7470-cason-cir/): Tri-level, 4 bed, 3 bath on a corner lot with RV parking. Open house Dec 12 and 13, 12 to 3 PM.
 - [About Tam](https://specialagenttam.com/about/)
 - [Contact](https://specialagenttam.com/contact/)
 
