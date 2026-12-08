@@ -28,18 +28,18 @@
 .card .front h3{font-size:clamp(40px,7vw,64px);line-height:.95;margin-top:14px;color:#0A0A0A}
 .card .porch{width:100%;max-width:340px;margin:20px auto 0;display:block}
 .card .front h3{margin-top:20px}
-.card .back{background:#0A0A0A;color:#fff;text-align:center;padding:36px 30px 32px}
-.card .back .sigscript{font-family:"Great Vibes","Brush Script MT",cursive;font-size:44px;color:var(--lime);line-height:1}
+.card .back{background:#fff;color:#0A0A0A;border-top:6px solid var(--pink);text-align:center;padding:36px 30px 32px}
+.card .back .sigscript{font-family:"Great Vibes","Brush Script MT",cursive;font-size:44px;color:var(--pink);line-height:1}
 .card .back .bbrand{font-family:var(--display);font-size:34px;letter-spacing:.03em;margin-top:14px}
 .card .back .bbrand span{color:var(--pink)}
-.card .back .bsub{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#A0A0A0;margin-top:6px}
+.card .back .bsub{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#4A4A4A;margin-top:6px}
 .card .back .bphone{font-family:var(--display);font-size:30px;color:var(--pink);margin-top:16px}
-.card .back .bweb{font-size:13px;color:#D6D6D6;margin-top:8px}
+.card .back .bweb{font-size:13px;color:#4A4A4A;margin-top:8px}
 @media print{.card .back{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .card .inside{background:var(--lime);padding:32px 40px}
 .card .inside .amt{font-family:var(--display);font-size:clamp(48px,8vw,76px);line-height:1;color:var(--pink);-webkit-text-stroke:1px #0A0A0A}
 .card .inside p{font-size:19px;margin-top:10px}
-.card .dep{background:#0A0A0A;color:var(--lime);padding:14px 18px;margin-top:18px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:15px}
+.card .dep{background:#fff;color:#0A0A0A;border:3px solid #0A0A0A;padding:14px 18px;margin-top:18px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:15px}
 .card .sig{font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:18px;font-weight:700}
 .letter h3{color:#0A0A0A;font-size:30px}
 .letter .stamp{display:inline-block;border:3px solid var(--pink);color:var(--pink);font-weight:800;letter-spacing:.14em;padding:6px 10px;text-transform:uppercase;font-size:13px}
@@ -64,20 +64,20 @@ body.no-xmas .xmas{display:none}body.no-xmas .noxmas{display:inline}
 .pf{display:none}
 .pf .front{background:#DB308C!important;text-align:center;padding:18px 14px;height:100%}
 .pf .inside{background:#D1F51C!important;padding:22px 20px;height:100%}
-.pf .back{background:#0A0A0A;color:#fff;text-align:center;height:100%;display:flex;flex-direction:column;justify-content:center;padding:18px}
+.pf .back{background:#fff;color:#0A0A0A;box-sizing:border-box;border:3px solid #DB308C;text-align:center;height:100%;display:flex;flex-direction:column;justify-content:center;padding:18px}
 .pf .front .kicker{font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:11px}
 .pf .front h3{color:#0A0A0A;margin-top:10px;font-size:26px;line-height:.95}
 .pf .porch{width:100%;max-width:260px;margin:10px auto 0;display:block}
-.pf .inside .dep{background:#0A0A0A;color:var(--lime);padding:10px 12px;margin-top:14px;font-weight:800;text-transform:uppercase;font-size:12px}
+.pf .inside .dep{background:#fff;color:#0A0A0A;border:2px solid #0A0A0A;padding:10px 12px;margin-top:14px;font-weight:800;text-transform:uppercase;font-size:12px}
 .pf .inside .amt{font-family:var(--display);font-size:46px;line-height:1;color:var(--pink);-webkit-text-stroke:1px #0A0A0A}
 .pf .inside p{color:#0A0A0A;font-size:15px;margin-top:8px}
 .pf [data-slot="inside"] .dep{display:none}
 .pf .in2 .kicker{font-family:var(--display);font-size:30px;color:#0A0A0A;text-transform:uppercase}
-.pf .back .sigscript{font-family:"Great Vibes",cursive;font-size:34px;color:var(--lime)}
+.pf .back .sigscript{font-family:"Great Vibes",cursive;font-size:34px;color:var(--pink)}
 .pf .back .bbrand{font-family:var(--display);font-size:24px;margin-top:8px}.pf .back .bbrand span{color:var(--pink)}
-.pf .back .bsub{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#A0A0A0;margin-top:4px}
+.pf .back .bsub{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#4A4A4A;margin-top:4px}
 .pf .back .bphone{font-family:var(--display);font-size:22px;color:var(--pink);margin-top:10px}
-.pf .back .bweb{font-size:11px;color:#D6D6D6;margin-top:6px}
+.pf .back .bweb{font-size:11px;color:#4A4A4A;margin-top:6px}
 @media print{
   body.print-qf .card,body.print-hf .card{display:none!important}
   body.print-qf .qf{display:grid;grid-template-columns:3.9in 3.9in;grid-template-rows:5.1in 5.1in;width:7.8in;height:10.2in;margin:0 auto;overflow:hidden;page-break-after:always;break-after:page}
@@ -190,8 +190,8 @@ fbq('init','26144033741916258');fbq('track','PageView');})();</script>
       <div class="sigscript">Tamara Stone</div>
       <div class="bbrand">SPECIAL AGENT <span>TAM</span></div>
       <div class="bsub">Real Estate · eXp Realty</div>
-      <div class="bphone">(503) 349-5236</div>
-      <div class="bweb">specialagenttam.com · Your Move, My Mission</div>
+      <div class="bphone">Call or text (503) 349-5236</div>
+      <div class="bweb">Book a call: book.specialagenttam.com<br>Your Move, My Mission</div>
     </div>
   </div>
 
@@ -243,7 +243,7 @@ fbq('init','26144033741916258');fbq('track','PageView');})();</script>
       <img src="/assets/tam-neon.jpg" alt="Tamara Stone" width="96" height="96" style="width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid #DB308C;flex:none">
       <div>
         <b style="display:block;font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:#4A4A4A">Courtesy of your friend in real estate</b>
-        <p style="margin-top:4px;font-size:15px"><b style="font-family:var(--display);font-size:24px;letter-spacing:.03em">SPECIAL AGENT <span style="color:#DB308C">TAM</span></b><br>Tamara Stone, Broker · eXp Realty<br>(503) 349-5236 · specialagenttam@gmail.com<br>Book a call: book.specialagenttam.com</p>
+        <p style="margin-top:4px;font-size:15px"><b style="font-family:var(--display);font-size:24px;letter-spacing:.03em">SPECIAL AGENT <span style="color:#DB308C">TAM</span></b><br>Tamara Stone, Broker · eXp Realty<br>Call or text (503) 349-5236<br>Book a call: book.specialagenttam.com</p>
       </div>
     </div>
     <p class="tiny">Tamara Stone, Broker · eXp Realty · Oregon License #201235217 · Equal Housing Opportunity. I'm a real estate broker, not a tax advisor or attorney.</p>
@@ -267,7 +267,7 @@ fbq('init','26144033741916258');fbq('track','PageView');})();</script>
       <img src="/assets/tam-neon.jpg" alt="Tamara Stone" width="96" height="96" style="width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid #DB308C;flex:none">
       <div>
         <b style="display:block;font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:#4A4A4A">Your friend in real estate</b>
-        <p style="margin-top:4px;font-size:15px"><b style="font-family:var(--display);font-size:24px;letter-spacing:.03em">SPECIAL AGENT <span style="color:#DB308C">TAM</span></b><br>Tamara Stone, Broker · eXp Realty<br>(503) 349-5236 · specialagenttam@gmail.com<br>Book a call: book.specialagenttam.com</p>
+        <p style="margin-top:4px;font-size:15px"><b style="font-family:var(--display);font-size:24px;letter-spacing:.03em">SPECIAL AGENT <span style="color:#DB308C">TAM</span></b><br>Tamara Stone, Broker · eXp Realty<br>Call or text (503) 349-5236<br>Book a call: book.specialagenttam.com</p>
       </div>
     </div>
   </div>
@@ -290,7 +290,7 @@ fbq('init','26144033741916258');fbq('track','PageView');})();</script>
       <img src="/assets/tam-neon.jpg" alt="Tamara Stone" width="96" height="96" style="width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid #DB308C;flex:none">
       <div>
         <b style="display:block;font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:#4A4A4A">Courtesy of your friend in real estate</b>
-        <p style="margin-top:4px;font-size:15px"><b style="font-family:var(--display);font-size:24px;letter-spacing:.03em">SPECIAL AGENT <span style="color:#DB308C">TAM</span></b><br>Tamara Stone, Broker · eXp Realty<br>(503) 349-5236 · specialagenttam@gmail.com<br>book.specialagenttam.com</p>
+        <p style="margin-top:4px;font-size:15px"><b style="font-family:var(--display);font-size:24px;letter-spacing:.03em">SPECIAL AGENT <span style="color:#DB308C">TAM</span></b><br>Tamara Stone, Broker · eXp Realty<br>Call or text (503) 349-5236<br>Book a call: book.specialagenttam.com</p>
       </div>
     </div>
   </div>
@@ -309,7 +309,7 @@ fbq('init','26144033741916258');fbq('track','PageView');})();</script>
       <div>
         <b style="display:block;color:#DB308C;text-transform:uppercase;letter-spacing:.06em;font-size:15px">Need a tax pro or estate attorney?</b>
         <p style="margin-top:6px;font-size:15px">I keep a short list of local pros my clients trust. Reach out and I'll connect you.</p>
-        <p style="margin-top:8px;font-size:15px"><b style="font-family:var(--display);font-size:24px;letter-spacing:.03em">SPECIAL AGENT <span style="color:#DB308C">TAM</span></b><br>Tamara Stone, Broker · eXp Realty<br>(503) 349-5236 · specialagenttam@gmail.com<br>book.specialagenttam.com</p>
+        <p style="margin-top:8px;font-size:15px"><b style="font-family:var(--display);font-size:24px;letter-spacing:.03em">SPECIAL AGENT <span style="color:#DB308C">TAM</span></b><br>Tamara Stone, Broker · eXp Realty<br>Call or text (503) 349-5236<br>Book a call: book.specialagenttam.com</p>
       </div>
     </div>
     <p class="tiny">I'm a real estate broker, not a tax advisor or attorney. A referral is a name to call, not advice. You choose who you hire.</p>
