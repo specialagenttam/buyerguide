@@ -7,14 +7,14 @@
     return { amt: LIMITS[ys[ys.length - 1]], known: false };
   }
   function money(n) { return "$" + n.toLocaleString("en-US"); }
-  var css = ".gc{background:#151515;border:1px solid var(--line,#262626);border-top:4px solid var(--lime,#D1F51C);padding:24px 22px;margin:36px 0}" +
-    ".gc h3{color:var(--lime,#D1F51C);margin-top:6px}.gc .gc-row{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}" +
-    ".gc label{display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#CFCFCF}" +
-    ".gc select{margin-top:6px;background:#0A0A0A;color:#fff;border:1px solid #444;padding:10px 12px;font-size:17px;min-width:150px}" +
-    ".gc .gc-out{margin-top:20px}.gc .gc-big{font-family:var(--display,Impact),sans-serif;font-size:clamp(44px,8vw,72px);line-height:1;color:var(--pink,#DB308C)}" +
-    ".gc .gc-line{color:#E8E8E8;margin-top:8px}.gc .gc-dec{background:var(--lime,#D1F51C);color:#0A0A0A;padding:14px 16px;margin-top:16px;font-weight:700}" +
-    ".gc .gc-fine{font-size:13px;color:#A0A0A0;margin-top:14px}" +
-    ".gc .btn-pink{color:#0A0A0A!important}.gc .btn-ghost{color:#FFFFFF!important}";
+  var css = ".gc{background:var(--panel,#F7F4EE);border:1px solid var(--line,#D9D3C7);border-top:4px solid var(--lime,#D1F51C);padding:24px 22px;margin:36px 0}" +
+    ".gc h3{color:var(--pink-text,#B0206E);margin-top:6px}.gc .gc-row{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}" +
+    ".gc label{display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#2A2A2A}" +
+    ".gc select{margin-top:6px;background:#FFFFFF;color:#0A0A0A;border:1px solid #767676;padding:10px 12px;font-size:17px;min-width:150px}" +
+    ".gc .gc-out{margin-top:20px}.gc .gc-big{font-family:var(--display,Impact),sans-serif;font-size:clamp(44px,8vw,72px);line-height:1;color:var(--pink-text,#B0206E)}" +
+    ".gc .gc-line{color:#2A2A2A;margin-top:8px}.gc .gc-dec{background:var(--lime,#D1F51C);color:#0A0A0A;padding:14px 16px;margin-top:16px;font-weight:700}" +
+    ".gc .gc-fine{font-size:13px;color:#5A5A5A;margin-top:14px}" +
+    ".gc .btn-pink{color:#0A0A0A!important}.gc .btn-ghost{color:#0A0A0A !important}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   function opts(max, sel) {

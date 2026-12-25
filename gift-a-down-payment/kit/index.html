@@ -11,12 +11,12 @@
 <link rel="stylesheet" href="/assets/site.css">
 <style>
 .kit{max-width:760px}
-.kit h2{font-size:clamp(28px,3.4vw,38px);color:var(--lime);margin:40px 0 10px}
-.kit p{color:#DADADA}
+.kit h2{font-size:clamp(28px,3.4vw,38px);color:var(--pink-text,#B0206E);margin:40px 0 10px}
+.kit p{color:#2A2A2A}
 .kf{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin-top:18px}
 .kf .full{grid-column:1/-1}
-.kf label{display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#CFCFCF}
-.kf input,.kf select{width:100%;margin-top:6px;background:#0A0A0A;color:#fff;border:1px solid #444;padding:11px 12px;font-size:17px;font-family:var(--body)}
+.kf label{display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#2A2A2A}
+.kf input,.kf select{width:100%;margin-top:6px;background:#FFFFFF;color:#0A0A0A;border:1px solid #767676;padding:11px 12px;font-size:17px;font-family:var(--body)}
 @media (max-width:700px){.kf{grid-template-columns:1fr}}
 .warn{background:var(--lime);color:#0A0A0A;padding:14px 16px;font-weight:700;margin-top:22px}
 /* printable sheets */
@@ -69,15 +69,15 @@ body.no-xmas .xmas{display:none}body.no-xmas .noxmas{display:inline}
 .pf .front h3{color:#0A0A0A;margin-top:10px;font-size:26px;line-height:.95}
 .pf .porch{width:100%;max-width:260px;margin:10px auto 0;display:block}
 .pf .inside .dep{background:#0A0A0A;color:var(--lime);padding:10px 12px;margin-top:14px;font-weight:800;text-transform:uppercase;font-size:12px}
-.pf .inside .amt{font-family:var(--display);font-size:46px;line-height:1;color:var(--pink);-webkit-text-stroke:1px #0A0A0A}
+.pf .inside .amt{font-family:var(--display);font-size:46px;line-height:1;color:var(--pink-text,#B0206E);-webkit-text-stroke:1px #0A0A0A}
 .pf .inside p{color:#0A0A0A;font-size:15px;margin-top:8px}
 .pf [data-slot="inside"] .dep{display:none}
 .pf .in2 .kicker{font-family:var(--display);font-size:30px;color:#0A0A0A;text-transform:uppercase}
-.pf .back .sigscript{font-family:"Great Vibes",cursive;font-size:34px;color:var(--lime)}
-.pf .back .bbrand{font-family:var(--display);font-size:24px;margin-top:8px}.pf .back .bbrand span{color:var(--pink)}
-.pf .back .bsub{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#A0A0A0;margin-top:4px}
-.pf .back .bphone{font-family:var(--display);font-size:22px;color:var(--pink);margin-top:10px}
-.pf .back .bweb{font-size:11px;color:#D6D6D6;margin-top:6px}
+.pf .back .sigscript{font-family:"Great Vibes",cursive;font-size:34px;color:var(--pink-text,#B0206E)}
+.pf .back .bbrand{font-family:var(--display);font-size:24px;margin-top:8px}.pf .back .bbrand span{color:var(--pink-text,#B0206E)}
+.pf .back .bsub{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#5A5A5A;margin-top:4px}
+.pf .back .bphone{font-family:var(--display);font-size:22px;color:var(--pink-text,#B0206E);margin-top:10px}
+.pf .back .bweb{font-size:11px;color:#2A2A2A;margin-top:6px}
 @media print{
   body.print-qf .card,body.print-hf .card{display:none!important}
   body.print-qf .qf{display:grid;grid-template-columns:3.9in 3.9in;grid-template-rows:5.1in 5.1in;width:7.8in;height:10.2in;margin:0 auto;overflow:hidden;page-break-after:always;break-after:page}
@@ -137,7 +137,7 @@ fbq('init','26144033741916258');fbq('track','PageView');})();</script>
   <div class="warn">Practice copy. Most lenders have the giver and the buyer sign the lender's own gift letter. This one gathers every detail they ask for, so the real one takes two minutes.</div>
   <div class="btns"><button class="btn btn-pink" type="button" onclick="kitPrint('qf')">Print at home &rarr;</button><button class="btn btn-lime" type="button" onclick="kitPrint('hf')">Print at a shop &rarr;</button><a class="btn btn-ghost" href="https://book.specialagenttam.com">Book a call with Tam</a></div>
   <p style="margin-top:16px"><b>Print at home:</b> any printer, one side of plain 8.5 x 11 paper. Fold it in half top to bottom, then in half again. Fold the check once to tuck it inside.</p><p><b>Print at a shop:</b> Staples, FedEx Office or a two-sided home printer. Use card stock, two-sided, flip on short edge. Fold once for a 5.5 x 8.5 card the check lies flat in.</p>
-  <p class="tiny" style="color:#A0A0A0!important">What you type stays in your browser. Nothing is sent or saved.</p>
+  <p class="tiny" style="color:#5A5A5A !important">What you type stays in your browser. Nothing is sent or saved.</p>
   <h2>2. Preview</h2>
   </div>
 
@@ -313,7 +313,7 @@ fbq('init','26144033741916258');fbq('track','PageView');})();</script>
   function money(v){var n=parseInt(String(v).replace(/[^0-9]/g,''),10);return isNaN(n)?'$________':'$'+n.toLocaleString('en-US')}
   if(!dec){
     $('k-label').textContent='Your Home Gift Kit';
-    $('k-h1').innerHTML='Wrap up a <span style="color:var(--pink)">front door.</span>';
+    $('k-h1').innerHTML='Wrap up a <span style="color:var(--pink-text,#B0206E)">front door.</span>';
     setAll('.c-kicker','Congratulations');setAll('.c-buydep','Gifts count in the year the check is deposited and clears.');
     
     setAll('.c-dep','Deposit this check right away and keep the receipt for your lender.');
@@ -350,10 +350,10 @@ fbq('init','26144033741916258');fbq('track','PageView');})();</script>
 })();
 </script>
 <!-- SAT notice -->
-<div id="sat-notice" class="noprint" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:99;max-width:720px;margin:0 auto;background:#141414;border:1px solid #262626;border-left:4px solid #D1F51C;padding:14px 16px;font-size:14px;color:#E8E8E8;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
-<span style="flex:1;min-width:220px">This site uses cookies and the Meta Pixel to measure visits and show you relevant ads. <a href="/privacy.html" style="color:#DB308C">Privacy</a></span>
+<div id="sat-notice" class="noprint" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:99;max-width:720px;margin:0 auto;background:#FFFFFF;border:2px solid #0A0A0A;border-left:8px solid #DB308C;padding:14px 16px;font-size:14px;color:#2A2A2A;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+<span style="flex:1;min-width:220px">This site uses cookies and the Meta Pixel to measure visits and show you relevant ads. <a href="/privacy.html" style="color:var(--pink-text,#B0206E)">Privacy</a></span>
 <button type="button" id="sat-ok" style="background:#D1F51C;color:#0A0A0A;border:0;padding:9px 14px;font-weight:800;cursor:pointer">OK</button>
-<button type="button" id="sat-out" style="background:transparent;color:#E8E8E8;border:1px solid #555;padding:9px 14px;cursor:pointer">Opt out</button>
+<button type="button" id="sat-out" style="background:transparent;color:#2A2A2A;border:1px solid #767676;padding:9px 14px;cursor:pointer">Opt out</button>
 </div>
 <script>(function(){var n=document.getElementById('sat-notice');try{if(!localStorage.getItem('sat_notice'))n.hidden=false;}catch(e){n.hidden=false;}
 document.getElementById('sat-ok').onclick=function(){try{localStorage.setItem('sat_notice','1')}catch(e){}n.hidden=true;n.style.display='none'};
